@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg-book-cover" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1d0f"/><stop offset="1" stop-color="#0c0804"/></linearGradient>
+<filter id="grain-book-cover" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.21"/></feComponentTransfer></filter>
+<radialGradient id="vig-book-cover" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#bg-book-cover)"/>
+<rect x="72" y="96" width="756" height="1008" fill="none" stroke="#d9b778" stroke-width="1.5" opacity="0.7"/>
+<rect x="126" y="168" width="648" height="600" fill="#4b3721"/>
+<circle cx="558" cy="360" r="81" fill="#d9b778" opacity="0.8"/>
+<path d="M 126 768 L 126 600 L 306 480 L 450 624 L 630 432 L 774 576 L 774 768 Z" fill="#8a6a3d"/>
+<text x="126" y="924" font-family="Georgia, serif" font-size="108" fill="#d9b778" letter-spacing="2">SAMPLE</text>
+<text x="126" y="1020" font-family="Georgia, serif" font-style="italic" font-size="54" fill="#d9b778" opacity="0.8">Title Placeholder</text>
+<rect width="900" height="1200" fill="url(#vig-book-cover)"/>
+<rect width="900" height="1200" filter="url(#grain-book-cover)" opacity="0.9"/>
+</svg>

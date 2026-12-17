@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="bg-game-character" cx="65.3%" cy="35%" r="80%"><stop offset="0" stop-color="#2b2a4a"/><stop offset="1" stop-color="#0a0a18"/></radialGradient>
+<radialGradient id="skin-game-character" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#c9b8e8"/><stop offset="1" stop-color="#7a6aa8"/></radialGradient>
+<filter id="blur-game-character"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="grain-game-character" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.175"/></feComponentTransfer></filter>
+<radialGradient id="vig-game-character" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="1000" height="1250" fill="url(#bg-game-character)"/>
+<circle cx="850" cy="250" r="300" fill="#c9b8e8" opacity="0.18" filter="url(#blur-game-character)"/>
+<path d="M 114.4 1250 C 134.4 875, 334.4 775, 534.4 750 C 734.4 775, 934.4 875, 954.4 1250 Z" fill="#121226"/>
+<rect x="474.4" y="611" width="120" height="175" fill="url(#skin-game-character)"/>
+<ellipse cx="534.4" cy="475" rx="149.6" ry="190.4" fill="url(#skin-game-character)"/>
+<path d="M 372.9 458 C 347.4 220, 721.4 220, 695.9 458 C 619.4 322, 449.4 322, 372.9 458 Z" fill="#14100d"/>
+<ellipse cx="687.4" cy="475" rx="20.4" ry="170" fill="#fff" opacity="0.18" filter="url(#blur-game-character)"/>
+<rect width="1000" height="1250" fill="url(#vig-game-character)"/>
+<rect width="1000" height="1250" filter="url(#grain-game-character)" opacity="0.9"/>
+</svg>

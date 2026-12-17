@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg-book-process-2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1d0f"/><stop offset="1" stop-color="#0c0804"/></linearGradient>
+<filter id="grain-book-process-2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.21"/></feComponentTransfer></filter>
+<radialGradient id="vig-book-process-2" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#bg-book-process-2)"/>
+<rect x="48" y="54" width="1104" height="792" fill="#d9b778"/>
+<line x1="600" y1="54" x2="600" y2="846" stroke="#000" stroke-width="3" opacity="0.25"/>
+<rect x="96" y="126" width="456" height="450" fill="#4b3721"/>
+<path d="M 96 576 L 240 360 L 360 486 L 552 270 L 552 576 Z" fill="#8a6a3d"/><rect x="672" y="144" width="493.7" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="207" width="474.4" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="270" width="344.2" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="333" width="438.5" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="396" width="491.3" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="459" width="269.6" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="522" width="432.8" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="585" width="412.1" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="648" width="378.9" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="672" y="720" width="168" height="54" fill="#4b3721"/>
+<rect width="1200" height="900" fill="url(#vig-book-process-2)"/>
+<rect width="1200" height="900" filter="url(#grain-book-process-2)" opacity="0.9"/>
+</svg>

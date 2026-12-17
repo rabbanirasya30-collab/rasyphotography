@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1000" viewBox="0 0 1300 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg-human-01" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b27a"/><stop offset="0.55" stop-color="#a85a3a"/><stop offset="1" stop-color="#2b1a14"/></linearGradient><filter id="blur-human-01"><feGaussianBlur stdDeviation="39"/></filter>
+<filter id="grain-human-01" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.175"/></feComponentTransfer></filter>
+<radialGradient id="vig-human-01" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="1300" height="1000" fill="url(#bg-human-01)"/>
+<circle cx="784.4" cy="300" r="286" fill="#ffe0a8" opacity="0.55" filter="url(#blur-human-01)"/>
+<circle cx="784.4" cy="300" r="78" fill="#fff" opacity="0.85"/>
+<rect y="800" width="1300" height="200" fill="#1a100c"/><g fill="#0b0b0b"><circle cx="455" cy="480" r="30.6"/><path d="M 400.6 820 Q 387 616 455 527.6 Q 523 616 509.4 820 Z"/></g><g fill="#0b0b0b"><circle cx="715" cy="400" r="37.8"/><path d="M 647.8 820 Q 631 568 715 458.8 Q 799 568 782.2 820 Z"/></g><g fill="#0b0b0b"><circle cx="884" cy="540" r="25.2"/><path d="M 839.2 820 Q 828 652 884 579.2 Q 940 652 928.8 820 Z"/></g>
+<rect width="1300" height="1000" fill="url(#vig-human-01)"/>
+<rect width="1300" height="1000" filter="url(#grain-human-01)" opacity="0.9"/>
+</svg>

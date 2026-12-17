@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg-book-page-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1d0f"/><stop offset="1" stop-color="#0c0804"/></linearGradient>
+<filter id="grain-book-page-1" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.21"/></feComponentTransfer></filter>
+<radialGradient id="vig-book-page-1" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="1400" height="1000" fill="url(#bg-book-page-1)"/>
+<rect x="56" y="60" width="1288" height="880" fill="#d9b778"/>
+<line x1="700" y1="60" x2="700" y2="940" stroke="#000" stroke-width="3" opacity="0.25"/>
+<rect x="112" y="140" width="532" height="500" fill="#4b3721"/>
+<path d="M 112 640 L 280 400 L 420 540 L 644 300 L 644 640 Z" fill="#8a6a3d"/><rect x="784" y="160" width="480.2" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="230" width="495.2" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="300" width="462.3" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="370" width="397.3" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="440" width="349.5" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="510" width="507.6" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="580" width="416" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="650" width="570.5" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="720" width="497.5" height="5" fill="#8a6a3d" opacity="0.55"/><rect x="784" y="800" width="196" height="60" fill="#4b3721"/>
+<rect width="1400" height="1000" fill="url(#vig-book-page-1)"/>
+<rect width="1400" height="1000" filter="url(#grain-book-page-1)" opacity="0.9"/>
+</svg>

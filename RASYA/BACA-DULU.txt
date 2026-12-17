@@ -1,0 +1,14 @@
+RASYA — Photography & Creative Studio
+
+WEBSITE/index.html -> SIAP PAKAI (satu file). Klik dua kali, atau Live Server di folder WEBSITE.
+Kontak diatur di blok window.RASYA_CONFIG (paling atas index.html):
+  WhatsApp 081558470000, Instagram rarphotograpy. Email & Behance masih kosong (tidak ditampilkan).
+
+Halaman admin booking: WEBSITE/index.html#/admin  (tidak ada di menu).
+Harga di halaman Services adalah CONTOH — ganti di SOURCE/src/data/services.ts lalu build ulang.
+
+SOURCE/ -> kode React + TypeScript + Vite untuk diedit.
+           cd SOURCE -> npm install -> npm run dev
+           Jangan buka SOURCE/index.html dengan Live Server (akan putih).
+           Build ulang: npm run build (hasil: SOURCE/dist/index.html).
+Detail lengkap: SOURCE/README.md

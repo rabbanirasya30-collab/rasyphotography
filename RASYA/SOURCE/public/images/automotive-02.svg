@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1100" viewBox="0 0 1100 1100" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg-automotive-02" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1f24"/><stop offset="1" stop-color="#07080a"/></linearGradient><linearGradient id="car-automotive-02" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e3a5f"/><stop offset="1" stop-color="#0e1c30"/></linearGradient><filter id="blur-automotive-02"><feGaussianBlur stdDeviation="11"/></filter>
+<filter id="grain-automotive-02" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.175"/></feComponentTransfer></filter>
+<radialGradient id="vig-automotive-02" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="1100" height="1100" fill="url(#bg-automotive-02)"/>
+<rect y="748" width="1100" height="352" fill="#2c3239"/>
+<ellipse cx="550" cy="754" rx="375.1" ry="33" fill="#000" opacity="0.7" filter="url(#blur-automotive-02)"/>
+<path d="M 209 748 L 209 660 Q 277.2 627 379.5 611.6 Q 468.2 495 584.1 501.6 Q 700 506 754.6 611.6 Q 850.1 627 891 671 L 891 748 Z" fill="url(#car-automotive-02)"/>
+<path d="M 413.6 611.6 Q 481.8 528 577.3 528 Q 672.8 532.4 720.5 611.6 Z" fill="#05070a" opacity="0.85"/>
+<rect x="209" y="660" width="682" height="8.8" fill="#bfe3ff" opacity="0.8"/><circle cx="345.4" cy="748" r="74.8" fill="#050505"/><circle cx="345.4" cy="748" r="39.6" fill="#0e1c30"/><circle cx="754.6" cy="748" r="74.8" fill="#050505"/><circle cx="754.6" cy="748" r="39.6" fill="#0e1c30"/><rect x="88" y="242" width="924" height="3" fill="#bfe3ff" opacity="0.6"/><ellipse cx="877.4" cy="682" rx="33" ry="11" fill="#bfe3ff"/>
+<rect width="1100" height="1100" fill="url(#vig-automotive-02)"/>
+<rect width="1100" height="1100" filter="url(#grain-automotive-02)" opacity="0.9"/>
+</svg>

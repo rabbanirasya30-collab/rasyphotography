@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="bg-portrait-01" cx="51.2%" cy="35%" r="80%"><stop offset="0" stop-color="#4a3526"/><stop offset="1" stop-color="#120c08"/></radialGradient>
+<radialGradient id="skin-portrait-01" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#e7b894"/><stop offset="1" stop-color="#b27a54"/></radialGradient>
+<filter id="blur-portrait-01"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="grain-portrait-01" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.175"/></feComponentTransfer></filter>
+<radialGradient id="vig-portrait-01" cx="50%" cy="50%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+</defs>
+<rect width="1000" height="1250" fill="url(#bg-portrait-01)"/>
+<circle cx="850" cy="250" r="300" fill="#e7b894" opacity="0.18" filter="url(#blur-portrait-01)"/>
+<path d="M 81.2 1250 C 101.2 875, 301.2 775, 501.2 750 C 701.2 775, 901.2 875, 921.2 1250 Z" fill="#1c1815"/>
+<rect x="441.2" y="611" width="120" height="175" fill="url(#skin-portrait-01)"/>
+<ellipse cx="501.2" cy="475" rx="149.6" ry="190.4" fill="url(#skin-portrait-01)"/>
+<path d="M 339.7 458 C 314.2 220, 688.2 220, 662.7 458 C 586.2 322, 416.2 322, 339.7 458 Z" fill="#14100d"/>
+<ellipse cx="654.2" cy="475" rx="20.4" ry="170" fill="#fff" opacity="0.18" filter="url(#blur-portrait-01)"/>
+<rect width="1000" height="1250" fill="url(#vig-portrait-01)"/>
+<rect width="1000" height="1250" filter="url(#grain-portrait-01)" opacity="0.9"/>
+</svg>
